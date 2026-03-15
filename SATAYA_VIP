@@ -1,0 +1,66 @@
+-- [[ كلمة السر هي اسمك ]]
+local كلمة_السر_الصحيحة = "SATAYA_VIP" 
+
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Parent = game:GetService("CoreGui")
+
+-- 1. نافذة تسجيل الدخول
+local LoginFrame = Instance.new("Frame")
+LoginFrame.Size = UDim2.new(0, 280, 0, 180)
+LoginFrame.Position = UDim2.new(0.5, -140, 0.5, -90)
+LoginFrame.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+LoginFrame.BorderSizePixel = 2
+LoginFrame.BorderColor3 = Color3.fromRGB(255, 0, 0)
+LoginFrame.Active = true
+LoginFrame.Draggable = true
+LoginFrame.Parent = ScreenGui
+
+local LoginTitle = Instance.new("TextLabel")
+LoginTitle.Text = "تسجيل الدخول | ساتايا في آي بي"
+LoginTitle.Size = UDim2.new(1, 0, 0, 40)
+LoginTitle.BackgroundColor3 = Color3.fromRGB(150, 0, 0)
+LoginTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
+LoginTitle.Font = Enum.Font.SourceSansBold
+LoginTitle.TextSize = 18
+LoginTitle.Parent = LoginFrame
+
+local PassBox = Instance.new("TextBox")
+PassBox.PlaceholderText = "اكتب كلمة السر هنا..."
+PassBox.Size = UDim2.new(0.8, 0, 0, 40)
+PassBox.Position = UDim2.new(0.1, 0, 0.35, 0)
+PassBox.Text = ""
+PassBox.Parent = LoginFrame
+
+local EnterBtn = Instance.new("TextButton")
+EnterBtn.Text = "تفعيل السكربت"
+EnterBtn.Size = UDim2.new(0.8, 0, 0, 40)
+EnterBtn.Position = UDim2.new(0.1, 0, 0.65, 0)
+EnterBtn.BackgroundColor3 = Color3.fromRGB(0, 120, 0)
+EnterBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+EnterBtn.Font = Enum.Font.SourceSansBold
+EnterBtn.Parent = LoginFrame
+
+-- 2. القائمة الرئيسية (تظهر بعد كلمة السر)
+local function تشغيل_القائمة_الرئيسية()
+    local MainFrame = Instance.new("Frame")
+    MainFrame.Size = UDim2.new(0, 220, 0, 250)
+    MainFrame.Position = UDim2.new(0.1, 0, 0.4, 0)
+    MainFrame.BackgroundColor3 = Color3.fromRGB(15, 15, 15)
+    MainFrame.BorderSizePixel = 2
+    MainFrame.BorderColor3 = Color3.fromRGB(255, 0, 0)
+    MainFrame.Active = true
+    MainFrame.Draggable = true
+    MainFrame.Visible = true
+    MainFrame.Parent = ScreenGui
+
+    local MainTitle = Instance.new("TextLabel")
+    MainTitle.Text = "قائمة SATAYA_VIP"
+    MainTitle.Size = UDim2.new(1, 0, 0, 40)
+    MainTitle.BackgroundColor3 = Color3.fromRGB(150, 0, 0)
+    MainTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
+    MainTitle.Font = Enum.Font.SourceSansBold
+    MainTitle.Parent = MainFrame
+
+    -- زر إخفاء وإظهار القائمة (عربي)
+    local ToggleBtn = Instance.new("TextButton")
+    ToggleBtn.
